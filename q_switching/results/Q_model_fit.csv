@@ -1,0 +1,2 @@
+q_fit,loo_q_min,loo_q_max,RMSE_kHz,R2_descriptive,P_ref_nominal_W,Pth_fit_nominal_W,Bth_theory_m3inv_sinv,Bth_fit_nominal_m3inv_sinv,d_effective_nominal_um,eta_effective_d200,d_constrained_nominal_um
+0.8562472707920322,0.8459478850624419,0.8642423603545937,0.3278685610912901,0.7167015402249842,1.6,1.3699956332672516,1.383734959541662e+27,2.2183440118930783e+28,800.7887934415396,0.062376933069132855,300.0
